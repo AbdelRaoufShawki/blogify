@@ -1,0 +1,19 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="80" y1="40" x2="1120" y2="635" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2F6FFF" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#2F6FFF" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" rx="40" fill="url(#g)"/>
+  <circle cx="300" cy="360" r="200" fill="#2F6FFF" fill-opacity="0.08"/>
+  <circle cx="950" cy="250" r="150" fill="#2F6FFF" fill-opacity="0.10"/>
+  <rect x="110" y="160" width="540" height="360" rx="28" fill="#FFFFFF" fill-opacity="0.55" stroke="#0F172A" stroke-opacity="0.08"/>
+  <rect x="160" y="220" width="300" height="18" rx="9" fill="#0F172A" fill-opacity="0.20"/>
+  <rect x="160" y="260" width="430" height="14" rx="7" fill="#0F172A" fill-opacity="0.12"/>
+  <rect x="160" y="292" width="380" height="14" rx="7" fill="#0F172A" fill-opacity="0.10"/>
+  <rect x="160" y="360" width="250" height="44" rx="14" fill="#2F6FFF" fill-opacity="0.25"/>
+  <path d="M820 470C880 420 930 510 1010 455C1080 405 1120 430 1160 380" stroke="#2F6FFF" stroke-opacity="0.30" stroke-width="10" stroke-linecap="round"/>
+  <text x="70" y="110" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial" font-size="54" font-weight="700" fill="#0F172A" fill-opacity="0.88">Minimal JS</text>
+  <text x="70" y="165" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial" font-size="28" font-weight="500" fill="#556070">Menu " search " comments</text>
+</svg>
